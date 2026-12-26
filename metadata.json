@@ -1,0 +1,6 @@
+{
+  "name": "Delivery Kalesh",
+  "description": "Chaotic 3D Indian street scooter delivery racing game with winding roads, rival battles, live minimap, upbeat desi soundtrack, and 30 Hindi/Hinglish dialogues.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
